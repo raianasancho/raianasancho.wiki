@@ -3,5 +3,5 @@
 ## [Resources](./Resources.md)
 
 - ### Quick Resources
-  - [Configurando ESLint e Prettier](ESLint-e-Prettier.md)
+  - [Configurando ESLint e Prettier](Configurando-ESLint-e-Prettier.md)
 - ### Biblioteca
