@@ -88,11 +88,11 @@ Modificações no arquivo `.eslinrc.json`:
 
 Ignorando arquivos que não queremos que sejam verificados:
 
-```json
+```
 $ touch .eslintignore
 ```
 
-```json
+```
 node_modules
 dist
 ```
@@ -102,7 +102,7 @@ Adicionar um script para o lint:
 ```json
 {
   "scripts": {
-    ...
+    //...
     "lint": "eslint . --ext .ts",
     "lint-and-fix": "eslint . --ext .ts --fix"
   }
@@ -111,13 +111,13 @@ Adicionar um script para o lint:
 
 Rodar o lint para verificação de erros:
 
-```json
+```
 $ npm run lint
 ```
 
 Rodar o lint para verificação e correção automática de erros:
 
-```json
+```
 $ npm run lint-and-fix
 ```
 
@@ -153,7 +153,7 @@ Inclua a linha abaixo no seu packages.json. Ela informa ao Prettier qual pasta d
 ```json
 {
   "scripts": {
-    ...
+    //...
     "prettier-format": "prettier --config .prettierrc 'src/**/*.ts' --write"
   }
 }
@@ -174,7 +174,7 @@ No VSCode, abra as configurações (`CTRL + Shift + P` , escreva `preferences op
 
 Com o ESLint e o Prettier instalados, instale esses dois pacotes:
 
-```json
+```
 $ npm install --save-dev eslint-config-prettier eslint-plugin-prettier
 ```
 
@@ -187,15 +187,15 @@ $ npm install --save-dev eslint-config-prettier eslint-plugin-prettier
 {
   "root": true,
   "plugins": [
-    ...
+    //...
     "prettier"
   ],
   "extends": [
-    ...
+    //...
     "prettier"
   ],
   "rules": {
-    ...
+    //...
     "no-console": 1,
     "prettier/prettier": 2
   }
