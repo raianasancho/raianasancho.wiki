@@ -1,5 +1,3 @@
-# NVM (node version manager)
-
 NVM (node version manager) allow us to work with different versions of node in a fast and simple way.
 
 ## Windows install:
