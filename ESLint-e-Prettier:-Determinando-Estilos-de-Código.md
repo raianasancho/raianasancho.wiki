@@ -10,11 +10,7 @@ Setup rápido de configuração de ESLint com a extensão Prettier do VSCode par
 
 [- ESLint Plugins](#eslint-plugins)
 
----
-
 ## ESLint: Instalação e configuração inicial
-
----
 
 Para utilizar o ESLint, é preciso primeiro fazer a instalação no projeto:
 
@@ -125,11 +121,7 @@ Rodar o lint para verificação e correção automática de erros:
 $ npm run lint-and-fix
 ```
 
----
-
 ## Prettier: Instalação e configuração inicial
-
----
 
 O Prettier é uma [extensão](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) para o VSCode
 Criando o arquivo de configuração do Prettier:
@@ -167,11 +159,7 @@ Inclua a linha abaixo no seu packages.json. Ela informa ao Prettier qual pasta d
 }
 ```
 
----
-
 ## VSCode: Configurando a formatação automática
-
----
 
 No VSCode, abra as configurações (`CTRL + Shift + P` , escreva `preferences open settings` e escolha a opção JSON) e verifique se as suas preferências possuem as duas configurações abaixo:
 
