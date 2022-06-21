@@ -1,4 +1,4 @@
-Olá, bem-vindos aos meus resources.
+Olá, bem-vindos aos meus **_resources_**.
 
 Este espaço funciona como uma pequena biblioteca em que guardo minhas anotações de estudos e guias rápidos de configurações que preciso repetir com frequência. Tudo aqui está em constante edição e sendo complementado conforme eu estudo ou documento processos repetitivos.
 
