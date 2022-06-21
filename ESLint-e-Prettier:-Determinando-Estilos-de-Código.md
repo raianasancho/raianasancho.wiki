@@ -1,5 +1,3 @@
-# ESLint e Prettier: Determinando Estilos de Código
-
 Setup rápido de configuração de ESLint com a extensão Prettier do VSCode para a estruturação e verificação de estilos de código.
 
 [**- ESLint: Instalação e configuração inicial**](#eslint-instalação-e-configuração-inicial)
