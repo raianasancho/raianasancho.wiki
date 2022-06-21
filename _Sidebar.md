@@ -1,5 +1,4 @@
 - [Home](./Home)
-- [Resources](./Resources)
-- Quick Resources
-  - [Configurando ESLint e Prettier](./Configurando-ESLint-e-Prettier)
-- Biblioteca
+  - Configurations
+    - [Configurando ESLint e Prettier](./Resources/Configurations/vscode-configuring-eslint-prettier)
+    - [NVM: Node Version Manager](./Resources/Configurations/nvm-node-version-manager)
