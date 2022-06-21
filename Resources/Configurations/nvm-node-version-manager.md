@@ -12,18 +12,26 @@ Download it from: [https://github.com/coreybutler/nvm-windows/releases](https://
 $ nvm version
 ```
 
+- Restart the computer
+
 ## Using nvm (on Terminal):
 
 - Install latest LTS version of node:
 
 ```
-$ nvm install --lts
+$ nvm install lts
 ```
 
 - Set the version to be used:
 
 ```
 $ nvm use 16.13.0
+```
+
+- Or use latest LTS version:
+
+```
+$ nvm use lts
 ```
 
 - Check all installed versions of node:
