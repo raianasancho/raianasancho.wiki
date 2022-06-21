@@ -1,3 +1,5 @@
 - [Home](./Home)
 - [Resources](./Resources)
+- Quick Resources
   - [Configurando ESLint e Prettier](./Configurando-ESLint-e-Prettier)
+- Biblioteca
