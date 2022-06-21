@@ -1,5 +1,3 @@
-# VSCode: Configuring ESLint and Prettier
-
 Quick setup of ESLint configuration along with VSCode's Prettier extension for automatically structuring and checking code styles.
 
 [**- ESLint: Initial installation and configuration**](#eslint-initial-installation-and-configuration)
