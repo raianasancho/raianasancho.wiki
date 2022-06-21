@@ -43,3 +43,23 @@ $ nvm ls
 ```
 $ nvm uninstall 16.13.0
 ```
+
+---
+
+To set an specific version for a project create an .nvmrc file on root and include the desired version.
+
+```
+$ touch .nvmrc
+```
+
+Include version: `v16.13.0`
+
+```
+$ nvm use
+```
+
+- The the current version being used:
+
+```
+$ nvm current
+```
