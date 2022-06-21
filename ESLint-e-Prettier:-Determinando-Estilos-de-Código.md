@@ -102,7 +102,6 @@ Adicionar um script para o lint:
 ```json
 {
   "scripts": {
-    //...
     "lint": "eslint . --ext .ts",
     "lint-and-fix": "eslint . --ext .ts --fix"
   }
@@ -153,7 +152,6 @@ Inclua a linha abaixo no seu packages.json. Ela informa ao Prettier qual pasta d
 ```json
 {
   "scripts": {
-    //...
     "prettier-format": "prettier --config .prettierrc 'src/**/*.ts' --write"
   }
 }
@@ -164,9 +162,7 @@ Inclua a linha abaixo no seu packages.json. Ela informa ao Prettier qual pasta d
 No VSCode, abra as configurações (`CTRL + Shift + P` , escreva `preferences open settings` e escolha a opção JSON) e verifique se as suas preferências possuem as duas configurações abaixo:
 
 ```json
-// Default (format when you paste)
 "editor.formatOnPaste": true,
-// Default (format when you save)
 "editor.formatOnSave": true,
 ```
 
@@ -187,15 +183,12 @@ $ npm install --save-dev eslint-config-prettier eslint-plugin-prettier
 {
   "root": true,
   "plugins": [
-    //...
     "prettier"
   ],
   "extends": [
-    //...
     "prettier"
   ],
   "rules": {
-    //...
     "no-console": 1,
     "prettier/prettier": 2
   }
