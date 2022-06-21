@@ -1,4 +1,4 @@
 - [Home](./Home)
   - Configurations
-    - [NVM: Node Version Manager](./Resources/Configurations/nvm-node-version-manager)
-    - [VSCode: Configuring ESLint and Prettier](./Resources/Configurations/vscode-configuring-eslint-prettier)
+    - [NVM: Node Version Manager](./nvm-node-version-manager)
+    - [VSCode: Configuring ESLint and Prettier](./vscode-configuring-eslint-prettier)
