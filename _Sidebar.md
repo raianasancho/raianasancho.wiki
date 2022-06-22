@@ -3,7 +3,7 @@
   <summary>Package Managers</summary>
 
   - [NVM: Node Version Manager](./NVM)
-  - [Volta Package Manager](./Volta Package Manager)
+  - [Volta Package Manager](./Volta-Package-Manager)
 
   </details>
   <details>
